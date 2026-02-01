@@ -1,0 +1,14 @@
+/home/ksil/Projects/KGE/KUnionExp/bin/Debug/net10.0/KUnionExp
+/home/ksil/Projects/KGE/KUnionExp/bin/Debug/net10.0/KUnionExp.deps.json
+/home/ksil/Projects/KGE/KUnionExp/bin/Debug/net10.0/KUnionExp.runtimeconfig.json
+/home/ksil/Projects/KGE/KUnionExp/bin/Debug/net10.0/KUnionExp.dll
+/home/ksil/Projects/KGE/KUnionExp/bin/Debug/net10.0/KUnionExp.pdb
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/KUnionExp.GeneratedMSBuildEditorConfig.editorconfig
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/KUnionExp.AssemblyInfoInputs.cache
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/KUnionExp.AssemblyInfo.cs
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/KUnionExp.csproj.CoreCompileInputs.cache
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/KUnionExp.dll
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/refint/KUnionExp.dll
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/KUnionExp.pdb
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/KUnionExp.genruntimeconfig.cache
+/home/ksil/Projects/KGE/KUnionExp/obj/Debug/net10.0/ref/KUnionExp.dll
